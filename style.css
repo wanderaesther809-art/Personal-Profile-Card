@@ -29,3 +29,8 @@ body {
   object-fit: cover;
   margin-top: 20px;
 }
+
+h1 {
+  font-size: 40px;
+  color: purple;
+}
